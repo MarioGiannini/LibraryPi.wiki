@@ -13,5 +13,3 @@ Copy the Site PHP files to your web server.  The setup of the database connectio
 Run the Stage3.sql script against your MySQL database.  It assumes a database named ‘lp’ will be created and used.
 
 Tesseract needs to be installed, and configured with your desired language, including files like osd.traineddata and/or eng.traineddata, etc.  Tesseract must be able to be invoked using the exec command in PHP.
-
-* 
