@@ -5,6 +5,8 @@ The Library Pi project was a demonstration project for the Raspberry Pi computer
 * Internet Archive Book Reader for display of books.
 
 Note that full documentation on the development of Library Pi is available at www.librarypi.com
+The IA bookreader is at https://archive.org/details/BookReader
+
 
 **Installation**<br>
 Copy the Site PHP files to your web server.  The setup of the database connection can be done manually, or you must give the Apache server write access to the sites root folder.  
